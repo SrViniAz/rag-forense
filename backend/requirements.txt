@@ -1,0 +1,22 @@
+# RAG Forense v2 — Dependências
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.18
+pydantic==2.10.3
+pydantic-settings==2.7.0
+
+openai==1.57.4
+azure-ai-documentintelligence==1.0.0
+azure-ai-contentsafety==1.0.0
+azure-search-documents==11.6.0
+azure-cosmos==4.9.0
+azure-storage-blob==12.23.1
+azure-identity==1.19.0
+azure-keyvault-secrets==4.8.0
+azure-monitor-opentelemetry==1.6.4
+
+reportlab==4.2.2
+python-dotenv==1.0.1
+httpx==0.28.1
+aiofiles==24.1.0
+numpy>=1.26.0

@@ -1,0 +1,194 @@
+================================================================================
+CONSTRUTÉCBR INFRAESTRUTURA S.A.
+MANUAL DE GOVERNANÇA DE AGENTES — MGA-000
+Orquestrador do Sistema RAG Forense Multi-Agente
+Versão 1.0 | Vigência: 2024 | Documento de Referência do Sistema
+================================================================================
+
+CAPÍTULO 1 — ARQUITETURA MULTI-AGENTE
+
+1.1 PROPÓSITO DO ORQUESTRADOR
+O Agente Orquestrador é o ponto central de entrada de todas as consultas do sistema
+RAG Forense. Ele analisa a intenção da pergunta e delega a consulta ao(s) agente(s)
+especialista(s) mais adequados, consolida as respostas e garante que a resposta
+final seja coerente, rastreável e fundamentada.
+
+1.2 AGENTES ESPECIALISTAS DISPONÍVEIS
+
+AGENTE JURÍDICO (código: AGENT-JUR)
+- Especialidade: contratos, cláusulas, penalidades, litígios, propriedade intelectual
+- Base de conhecimento: Política Jurídica PJC-002 + contratos indexados
+- Gatilhos: palavras-chave como contrato, cláusula, multa, rescisão, prazo, penalidade,
+  violação, inadimplência, foro, arbitragem, propriedade intelectual, confidencialidade
+- Índice AI Search: rag-forense-contracts
+
+AGENTE FINANCEIRO (código: AGENT-FIN)
+- Especialidade: alçadas de aprovação, reembolsos, pagamentos, orçamento, fraude
+- Base de conhecimento: Política Financeira PFC-001 + dados financeiros indexados
+- Gatilhos: palavras-chave como aprovação, alçada, pagamento, reembolso, orçamento,
+  fornecedor, nota fiscal, conciliação, fraude, desvio, auditoria financeira, reajuste
+- Índice AI Search: rag-forense-contracts
+
+AGENTE DE COMPLIANCE (código: AGENT-COM)
+- Especialidade: LGPD, PLD, ética, conflito de interesse, anticorrupção, denúncias
+- Base de conhecimento: Política de Compliance PCE-003 + normas regulatórias
+- Gatilhos: palavras-chave como LGPD, dados pessoais, incidente, ANPD, corrupção,
+  lavagem, ética, conflito de interesse, denúncia, KYC, COAF, PLD, compliance
+- Índice AI Search: rag-forense-norms
+
+AGENTE DE SAÚDE (código: AGENT-SAU)
+- Especialidade: saúde ocupacional, SST, medicina do trabalho, ergonomia, assédio
+- Base de conhecimento: Política de Saúde PSSB-004 + laudos e procedimentos médicos
+- Gatilhos: palavras-chave como acidente, atestado, EPI, NR, CAT, ergonomia,
+  assédio, afastamento, exame médico, PCMSO, PGR, saúde mental, burnout
+- Índice AI Search: rag-forense-contracts
+
+AGENTE VALIDADOR (código: AGENT-VAL)
+- Especialidade: verificação de alucinações, consistência entre fontes, IA responsável
+- Função: avalia a resposta dos demais agentes ANTES de retornar ao usuário
+- Sempre acionado como última etapa do pipeline
+- Não gera resposta por si só — apenas valida e pontua as respostas dos especialistas
+
+
+1.3 REGRAS DE ROTEAMENTO DO ORQUESTRADOR
+
+REGRA 1 — Consulta de domínio único:
+Se a pergunta pertence claramente a um único domínio → delegar ao agente específico.
+Exemplo: "Qual é a alçada de aprovação para compras acima de R$50.000?"
+→ AGENT-FIN (único agente, resposta direta)
+
+REGRA 2 — Consulta multi-domínio:
+Se a pergunta atravessa dois ou mais domínios → acionar múltiplos agentes em paralelo
+e sintetizar as respostas.
+Exemplo: "O fornecedor atrasou a entrega e seus dados estão expostos num vazamento.
+O que devemos fazer?"
+→ AGENT-JUR (violação contratual) + AGENT-COM (incidente LGPD) + AGENT-VAL
+
+REGRA 3 — Pergunta ambígua:
+Se o domínio não pode ser determinado com > 60% de confiança → pedir esclarecimento
+ao usuário antes de delegar.
+Exemplo: "O que fazer com o fornecedor?"
+→ Orquestrador solicita: "Poderia especificar o contexto? (contratual, financeiro,
+  de dados, segurança)"
+
+REGRA 4 — Dados sensíveis (PII):
+Antes de qualquer delegação, o Agente de Segurança (safety_service) verifica se a
+consulta contém CPF, CNPJ, cartão de crédito, senha ou outros dados pessoais.
+Se detectado → bloquear e orientar o usuário a reformular sem dados pessoais.
+
+REGRA 5 — Pergunta fora do escopo corporativo:
+Se a pergunta não se relaciona com nenhuma política interna ou contrato indexado
+→ responder que o sistema não possui informações suficientes (confiança < 30%),
+sem tentar adivinhar ou extrapolar além das fontes disponíveis.
+
+
+CAPÍTULO 2 — PROTOCOLO DE RESPOSTA CONSOLIDADA
+
+2.1 FORMATO PADRÃO DA RESPOSTA ORQUESTRADA
+
+Toda resposta deve conter obrigatoriamente:
+
+[SEÇÃO 1 — SÍNTESE]
+Resposta direta e objetiva à pergunta em 2-4 parágrafos.
+Deve citar os fragmentos de origem usando [FRAG-N].
+Deve indicar quais agentes especialistas foram consultados.
+
+[SEÇÃO 2 — VIOLAÇÕES / RISCOS IDENTIFICADOS]
+Se houver violações ou riscos: listar em ordem de severidade (Alta → Média → Baixa).
+Cada item deve conter: referência da cláusula/política, descrição, recomendação de ação.
+
+[SEÇÃO 3 — RECOMENDAÇÕES]
+Ações recomendadas numeradas por ordem de prioridade e urgência.
+Sempre incluir prazo sugerido para cada ação.
+
+[SEÇÃO 4 — FONTES]
+Lista completa dos fragmentos consultados com documento de origem, página e seção.
+Score de relevância de cada fragmento.
+
+[SEÇÃO 5 — MÉTRICAS]
+Score de confiança composto (0-100%).
+Risco de alucinação (Nenhum / Baixo / Médio / Alto).
+Agentes consultados.
+
+2.2 REGRAS DE QUALIDADE DAS RESPOSTAS
+
+Regra de fundamentação:
+Toda afirmação deve ter suporte em pelo menos um fragmento da base de conhecimento.
+Afirmações sem suporte devem ser sinalizadas com: "(sem fonte identificada — verificar)".
+
+Regra de conflito entre fontes:
+Se dois documentos apresentarem informações contraditórias, o orquestrador deve:
+- Apresentar ambas as versões
+- Indicar qual é mais recente ou de maior hierarquia
+- Recomendar consulta ao especialista humano responsável pela área
+
+Regra de confiança mínima:
+Respostas com score de confiança < 70% devem conter aviso explícito.
+Respostas com score < 40% devem ser recusadas com orientação de reformulação.
+
+Regra de atualidade:
+Se um documento foi indexado há mais de 12 meses, a resposta deve incluir:
+"(atenção: verificar se esta política foi atualizada recentemente)"
+
+
+CAPÍTULO 3 — CENÁRIOS TÍPICOS POR COMBINAÇÃO DE AGENTES
+
+3.1 CENÁRIO: VIOLAÇÃO CONTRATUAL COM IMPACTO FINANCEIRO
+Agentes: AGENT-JUR + AGENT-FIN + AGENT-VAL
+Exemplo: "O fornecedor cobrou reajuste pelo IGP-M mas o contrato prevê IPCA.
+Podemos glosar a diferença?"
+Fluxo: JUR identifica a cláusula de reajuste → FIN calcula o impacto e verifica
+alçada para aprovação da glosa → VAL verifica consistência → Orquestrador consolida
+
+3.2 CENÁRIO: INCIDENTE DE SEGURANÇA COM DADOS PESSOAIS
+Agentes: AGENT-COM + AGENT-JUR + AGENT-VAL
+Exemplo: "Nosso sistema foi invadido e dados de clientes foram expostos.
+Quais são os prazos e obrigações?"
+Fluxo: COM identifica obrigações LGPD (72h para ANPD) → JUR verifica cláusulas
+do contrato com fornecedor responsável → VAL valida → Orquestrador prioriza ações
+
+3.3 CENÁRIO: ACIDENTE DE TRABALHO COM TERCEIRIZADO
+Agentes: AGENT-SAU + AGENT-JUR + AGENT-COM + AGENT-VAL
+Exemplo: "Um prestador de serviços se acidentou nas nossas instalações. O que fazemos?"
+Fluxo: SAU aciona protocolo de CAT → JUR verifica responsabilidade solidária →
+COM verifica registros eSocial → VAL valida → Orquestrador define plano de ação
+
+3.4 CENÁRIO: APROVAÇÃO DE CONTRATO ACIMA DO LIMITE
+Agentes: AGENT-FIN + AGENT-JUR + AGENT-VAL
+Exemplo: "Precisamos contratar um serviço de R$ 350.000. Quem precisa aprovar?"
+Fluxo: FIN verifica tabela de alçadas → JUR verifica se precisa revisão jurídica →
+Orquestrador define o fluxo de aprovação necessário
+
+3.5 CENÁRIO: ASSÉDIO REPORTADO
+Agentes: AGENT-SAU + AGENT-COM + AGENT-JUR + AGENT-VAL
+Exemplo: "Uma colaboradora reportou assédio moral do gestor. Como proceder?"
+Fluxo: SAU aciona protocolo de saúde mental → COM aciona canal de denúncias →
+JUR verifica implicações legais → Orquestrador define plano integrado
+
+
+CAPÍTULO 4 — LIMITES DO SISTEMA
+
+4.1 O QUE O SISTEMA NÃO FAZ
+O RAG Forense é um sistema de suporte à decisão, não substitui:
+- Julgamento profissional de advogados, médicos, contadores ou compliance officers
+- Decisões que por lei exigem habilitação profissional específica
+- Consultas sobre situações que envolvam dados não indexados no sistema
+- Previsão de decisões judiciais ou arbitrais
+
+4.2 AVISO DE RESPONSABILIDADE
+Toda resposta do sistema deve incluir (quando aplicável):
+"Esta análise é baseada exclusivamente nos documentos indexados e tem caráter
+informativo. Decisões de impacto legal, financeiro ou regulatório significativo
+devem ser validadas por profissional habilitado."
+
+4.3 DADOS QUE NUNCA DEVEM SER FORNECIDOS AO SISTEMA
+- Dados pessoais de titulares identificáveis (CPF, RG, endereço, saúde)
+- Senhas, tokens de acesso ou credenciais
+- Informações de sigilo bancário
+- Dados de processos judiciais em andamento com estratégia sensível
+
+================================================================================
+FIM DO MANUAL DE GOVERNANÇA DE AGENTES — MGA-000
+Próxima revisão: conforme atualização do sistema
+Responsável: Equipe de Desenvolvimento RAG Forense
+================================================================================

@@ -1,0 +1,219 @@
+================================================================================
+CONSTRUTÉCBR INFRAESTRUTURA S.A.
+POLÍTICA JURÍDICA E GESTÃO DE CONTRATOS DE OBRA — PJC-002
+Versão 2.4 | Vigência: Fevereiro/2024 | Revisão: Fevereiro/2026
+Aprovada pelo: Diretoria Jurídica | CEO | Conselho de Administração
+================================================================================
+
+CAPÍTULO 1 — OBJETIVO E ESCOPO JURÍDICO
+
+1.1 OBJETIVO
+Estabelecer diretrizes para a gestão jurídica da organização, incluindo celebração
+e gestão de contratos, representação legal, gestão de litígios, propriedade
+intelectual e conformidade regulatória.
+
+1.2 BASE LEGAL
+- Código Civil Brasileiro (Lei 10.406/2002)
+- Código de Processo Civil (Lei 13.105/2015)
+- Lei de Arbitragem (Lei 9.307/1996)
+- Lei Anticorrupção (Lei 12.846/2013)
+- Lei de Acesso à Informação (Lei 12.527/2011)
+- CLT e legislação trabalhista aplicável
+
+
+CAPÍTULO 2 — GESTÃO DO CICLO DE VIDA DE CONTRATOS
+
+2.1 OBRIGATORIEDADE DE FORMALIZAÇÃO CONTRATUAL
+Todo acordo comercial deve ser formalizado por contrato escrito quando:
+- Valor total superior a R$ 5.000,00
+- Prazo de prestação superior a 30 dias
+- Envolva compartilhamento de dados, propriedade intelectual ou segredos industriais
+- Seja com parte estrangeira (independentemente do valor)
+
+2.2 ELEMENTOS OBRIGATÓRIOS EM CONTRATOS
+
+Todo contrato celebrado pela organização deve conter obrigatoriamente:
+
+a) Identificação completa das partes:
+   - Razão social, CNPJ, endereço e representantes legais com poderes comprovados
+   - Cópia do contrato social/estatuto e procuração (se aplicável)
+
+b) Objeto do contrato:
+   - Descrição clara e detalhada do produto, serviço ou obrigação
+   - Especificações técnicas anexadas quando aplicável
+
+c) Prazo e vigência:
+   - Data de início, término e condições de renovação
+   - Critérios objetivos para prorrogação
+
+d) Valor e condições de pagamento:
+   - Preço, forma, prazo e índice de reajuste
+   - Critérios para revisão de preços por eventos extraordinários
+
+e) Obrigações e responsabilidades:
+   - Obrigações de cada parte discriminadas individualmente
+   - Níveis de serviço (SLA) com métricas objetivas e verificáveis
+   - Responsabilidade por danos diretos e indiretos
+
+f) Penalidades e multas:
+   - Multa por inadimplência: máximo de 2% sobre o valor em atraso (Código Civil)
+   - Multa por rescisão imotivada: entre 10% e 20% do valor remanescente
+   - Multa por descumprimento de SLA: proporcional ao impacto, máximo 10%/mês
+   - Cláusula penal não pode acumular com perdas e danos salvo previsão expressa
+
+g) Rescisão:
+   - Hipóteses de rescisão por justa causa (inadimplência, falência, violação grave)
+   - Rescisão imotivada: aviso prévio mínimo de 30 dias
+   - Rescisão por caso fortuito ou força maior: sem penalidades
+
+h) Proteção de dados (LGPD):
+   - Classificação do fornecedor (controlador ou operador)
+   - Obrigações de segurança e sigilo dos dados
+   - Procedimento em caso de incidente
+
+i) Confidencialidade:
+   - Prazo: mínimo de 5 anos após o término do contrato
+   - Definição de informações confidenciais
+   - Penalidade por violação: mínimo R$ 50.000,00 por evento
+
+j) Propriedade intelectual:
+   - Titularidade de produtos desenvolvidos durante o contrato
+   - Licenças de uso de software e tecnologia
+
+k) Foro e resolução de disputas:
+    - Foro: comarca da sede da empresa (São Paulo/SP)
+    - Arbitragem: recomendada para contratos acima de R$ 500.000,00
+    - Mediação prévia: obrigatória para contratos com cláusula expressa
+
+2.3 REVISÃO E APROVAÇÃO JURÍDICA OBRIGATÓRIA
+A Diretoria Jurídica deve revisar TODOS os contratos que envolvam:
+- Valores acima de R$ 100.000,00
+- Prazo superior a 24 meses
+- Exclusividade ou cláusulas restritivas de concorrência
+- Cessão de propriedade intelectual
+- Garantias prestadas pela empresa (fiança, aval, hipoteca)
+- Jurisdição estrangeira ou arbitragem
+
+Prazo de revisão jurídica: 5 dias úteis (contratos padrão) ou 10 dias (contratos complexos).
+
+
+CAPÍTULO 3 — GESTÃO DE INADIMPLÊNCIA E PENALIDADES
+
+3.1 FLUXO DE COBRANÇA CONTRATUAL
+
+Fase 1 — Notificação (D+1 ao D+5 após vencimento):
+- Envio de notificação formal via e-mail e sistema (com aviso de recebimento)
+- Registro obrigatório no sistema de gestão de contratos (SGC)
+- Gestor do contrato responsável pelo primeiro contato
+
+Fase 2 — Cobrança formal (D+6 ao D+30):
+- Notificação extrajudicial via cartório ou advogado
+- Cálculo e comunicação formal das multas aplicáveis
+- Glosa proporcional nos próximos pagamentos
+
+Fase 3 — Procedimento jurídico (acima de D+31):
+- Encaminhamento para Diretoria Jurídica
+- Avaliação de execução judicial, arbitragem ou mediação
+- Protesto em cartório para valores acima de R$ 10.000,00
+
+3.2 CÁLCULO DE MULTAS E PENALIDADES
+
+Atraso na entrega de produtos/serviços:
+- 0,5% ao dia sobre o valor da parcela inadimplida
+- Limite máximo: 10% do valor total do contrato
+- Após atingir o limite: direito de rescisão com cumulação de perdas e danos
+
+Descumprimento de SLA:
+- Abatimento proporcional na fatura correspondente ao período
+- Multa adicional: 2% sobre o valor mensal por incidente comprovado
+- 3 incidências em 6 meses: direito de rescisão sem penalidade para a contratante
+
+Violação de confidencialidade:
+- Multa: R$ 100.000,00 por evento comprovado
+- Lucros cessantes calculados por perito independente
+- Medida liminar de cessação da divulgação indevida
+
+3.3 PRESCRIÇÃO DE CRÉDITOS CONTRATUAIS
+- Créditos por inadimplência contratual: 5 anos (Art. 205 CC)
+- Créditos trabalhistas: 2 anos após a extinção do contrato de trabalho
+- Créditos tributários: 5 anos (CTN)
+- Responsabilidade extracontratual: 3 anos (Art. 206 CC)
+
+
+CAPÍTULO 4 — PROPRIEDADE INTELECTUAL
+
+4.1 TITULARIDADE
+São de propriedade exclusiva da empresa:
+- Todo software, código-fonte, algoritmo, banco de dados desenvolvido por colaboradores
+  no exercício de suas funções (Art. 4º Lei 9.609/98)
+- Invenções e criações geradas com recursos, dados ou infraestrutura da empresa
+- Marcas, logotipos e identidade visual criados para a empresa
+
+4.2 TRANSFERÊNCIA DE TECNOLOGIA
+A cessão de propriedade intelectual a terceiros requer:
+- Aprovação do Conselho de Administração
+- Avaliação econômica por perito independente
+- Registro contratual com cláusula de reversão em caso de descumprimento
+
+4.3 USO DE SOFTWARE DE TERCEIROS
+- Todo software utilizado deve ter licença válida e registrada no inventário de TI
+- Software sem licença: colaborador e gestor sujeitos a rescisão por justa causa
+- Uso de IA generativa em documentos da empresa: sujeito à política de uso de IA
+
+
+CAPÍTULO 5 — GESTÃO DE LITÍGIOS E CONTINGÊNCIAS
+
+5.1 CLASSIFICAÇÃO DE RISCOS JURÍDICOS
+
+Risco Provável (perda > 50%):
+- Provisão integral obrigatória nas demonstrações financeiras (CPC 25)
+- Notificação ao Comitê de Auditoria
+- Divulgação em Fato Relevante (companhias abertas com causa > R$ 1MM)
+
+Risco Possível (perda 20% a 50%):
+- Divulgação em notas explicativas
+- Monitoramento trimestral pelo jurídico
+
+Risco Remoto (perda < 20%):
+- Registro interno
+- Reavaliação anual
+
+5.2 PODERES PARA ACORDOS E TRANSAÇÕES JUDICIAIS
+- Advogados externos: proposta de acordo deve ser submetida ao jurídico interno
+- Acordos até R$ 50.000,00: Gerente Jurídico
+- Acordos de R$ 50.001,00 a R$ 200.000,00: Diretor Jurídico
+- Acordos acima de R$ 200.000,00: CFO + CEO
+- Acordos acima de R$ 1.000.000,00: Conselho de Administração
+
+5.3 GESTÃO DE ADVOGADOS EXTERNOS
+- Contratação: processo seletivo com mínimo de 3 escritórios
+- Aprovação: Diretor Jurídico (até R$ 100K/ano) ou CFO (acima)
+- Relatórios mensais de andamento são obrigatórios
+- Custos fora do escopo contratado: aprovação prévia do Diretor Jurídico
+
+
+CAPÍTULO 6 — ÉTICA E ANTICORRUPÇÃO
+
+6.1 POLÍTICA ANTICORRUPÇÃO (Lei 12.846/2013)
+São expressamente proibidos:
+- Oferecimento de vantagens a agentes públicos (nacionais ou estrangeiros)
+- Pagamentos de facilitação (mesmo que corriqueiros no setor)
+- Financiamento de atos que atentem contra a administração pública
+- Uso de intermediários para pagamentos que seriam vedados diretamente
+
+6.2 DUE DILIGENCE DE PARCEIROS
+Antes de celebrar contrato com terceiro que tenha interface com o poder público:
+- Verificação de antecedentes no CEIS/CNEP (Cadastros Nacionais de Empresas)
+- Checagem de vínculos com Listas de Sancionados (OFAC, ONU)
+- Declaração de integridade assinada pelo parceiro
+
+6.3 DOAÇÕES E PATROCÍNIOS
+- Doações e patrocínios políticos: VEDADOS
+- Doações filantrópicas: aprovação da Diretoria Jurídica + CFO
+- Patrocínios comerciais acima de R$ 100.000,00: aprovação do CEO
+
+================================================================================
+FIM DA POLÍTICA JURÍDICA E GESTÃO DE CONTRATOS — PJC-002
+Próxima revisão: Fevereiro/2026
+Responsável: Diretoria Jurídica
+================================================================================

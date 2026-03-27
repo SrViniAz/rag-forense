@@ -1,0 +1,138 @@
+================================================================================
+CONSTRUTÉCBR INFRAESTRUTURA S.A.
+POLÍTICA DE SAÚDE, SEGURANÇA DO TRABALHO E BEM-ESTAR — PSSB-004
+Versão 2.0 | Vigência: Abril/2024 | Revisão: Abril/2026
+Aprovada pelo: Diretoria de RH | CEO | SESMT | CIPA
+================================================================================
+
+CAPÍTULO 1 — BASE LEGAL E ESCOPO
+
+1.1 NORMAS REGULAMENTADORAS APLICÁVEIS À CONSTRUÇÃO CIVIL
+Esta política atende às NRs do Ministério do Trabalho aplicáveis às obras da
+ConstrutécBR Infraestrutura S.A.:
+- NR-4: Serviços Especializados em Engenharia de Segurança (SESMT)
+- NR-5: Comissão Interna de Prevenção de Acidentes (CIPA)
+- NR-7: Programa de Controle Médico de Saúde Ocupacional (PCMSO)
+- NR-9: Avaliação e Controle das Exposições Ocupacionais (PGR)
+- NR-10: Instalações e serviços em eletricidade
+- NR-12: Segurança no trabalho em máquinas e equipamentos
+- NR-17: Ergonomia
+- NR-18: Segurança e saúde no trabalho na indústria da construção
+- NR-33: Segurança e saúde em espaços confinados (silos, caixas d'água)
+- NR-35: Trabalho em altura (acima de 2 metros)
+
+1.2 ESCOPO
+Aplica-se a todos os colaboradores diretos e subempreiteiros da ConstrutécBR
+em todos os canteiros de obra, unidades administrativas e instalações.
+
+CAPÍTULO 2 — PROTOCOLO DE ACIDENTE DE TRABALHO EM CANTEIRO
+
+2.1 FLUXO OBRIGATÓRIO — ACIDENTE COM COLABORADOR DIRETO OU SUBEMPREITEIRO
+
+Imediato (primeiros 30 minutos):
+1. Prestar socorro e acionar SAMU (192) ou bombeiros se necessário
+2. Preservar o local do acidente — PROIBIDO remover objetos antes da perícia
+3. Comunicar imediatamente ao engenheiro de segurança do canteiro e ao SESMT
+4. Paralisar atividade no ponto de acidente até liberação do SESMT
+
+Até 24 horas:
+5. Emitir CAT (Comunicação de Acidente de Trabalho) no eSocial — OBRIGATÓRIO
+6. Fotografar e documentar o local e as circunstâncias
+7. Colher depoimentos de 3 testemunhas no mínimo
+8. Notificar a Diretoria de Obras e o Jurídico
+
+Até 72 horas:
+9. Investigação pelo SESMT + CIPA com análise de causa raiz
+10. Relatório de acidente com medidas corretivas imediatas
+11. Comunicação ao Comitê de Gestão se acidente grave ou fatal
+
+2.2 RESPONSABILIDADE POR ACIDENTE DE SUBEMPREITEIRO
+A ConstrutécBR responde solidariamente por acidentes de subempreiteiros nas
+obras, conforme art. 186 e 927 CC e súmula 331 do TST. Portanto:
+- A CAT deve ser emitida pela ConstrutécBR mesmo se o acidentado for terceirizado
+- O custo de tratamento médico pode ser imputado ao subempreiteiro se comprovada
+  negligência com EPI ou treinamentos
+- Subempreiteiro sem PCMSO atualizado: suspensão imediata do contrato
+
+CAPÍTULO 3 — TRABALHO EM ALTURA (NR-35)
+
+3.1 DEFINIÇÃO E OBRIGATORIEDADE
+Todo trabalho executado acima de 2 metros do nível inferior, onde haja risco de
+queda, é considerado trabalho em altura e requer:
+- Treinamento NR-35 válido (reciclagem anual obrigatória)
+- EPI obrigatório: cinto de segurança tipo paraquedista + talabarte duplo com
+  absorvedor de energia + capacete com jugular + calçado de segurança
+- Permissão de Trabalho (PT) assinada pelo responsável técnico
+- Inspeção dos equipamentos antes de cada jornada
+
+3.2 CONDIÇÕES PROIBITIVAS
+É PROIBIDO trabalho em altura nas seguintes condições:
+- Chuva, neblina ou umidade que reduza visibilidade
+- Ventos acima de 40 km/h (verificar boletim meteorológico)
+- Presença de relâmpagos ou trovoadas na região
+- Trabalhador sem treinamento NR-35 válido
+- Ausência de talabarte duplo homologado (CA válido)
+
+3.3 PENALIDADES
+- Trabalho em altura sem EPI completo: interdição imediata + advertência formal
+- Reincidência: suspensão do trabalhador e notificação ao subempreiteiro
+- Acidente por falta de EPI em altura: responsabilidade recai sobre o fiscal de
+  segurança que autorizou a atividade
+
+CAPÍTULO 4 — NR-18: CONSTRUÇÃO CIVIL
+
+4.1 OBRIGAÇÕES DO CANTEIRO DE OBRA
+Todo canteiro da ConstrutécBR deve conter:
+- PCMAT (Programa de Condições e Meio Ambiente do Trabalho) aprovado antes do início
+- Instalações sanitárias: 1 vaso sanitário para cada 20 trabalhadores
+- Área de vivência: refeitório, vestiário e local de descanso adequados
+- Sinalização de segurança conforme NBR 7195 em todo o perímetro
+- Placa de obra com dados do responsável técnico (CREA/CAU)
+
+4.2 EPI OBRIGATÓRIO POR ATIVIDADE
+
+Serviços gerais de obra:
+- Capacete classe B (proteção elétrica)
+- Calçado de segurança com biqueira de aço
+- Colete refletivo
+- Óculos de proteção para serviços com poeira ou projeções
+
+Serviços elétricos (NR-10):
+- EPI classe II completo: luva isolante + capacete + botina isolada + óculos
+- Ferramenta isolada homologada
+- Tapete isolante quando em painéis energizados
+
+Serviços em espaço confinado (NR-33 — silos, caixas d'água, poços):
+- Detector de atmosfera explosiva ou tóxica (obrigatório antes de entrar)
+- Aparelho autônomo de respiração (SCBA) quando O2 < 20,5%
+- Vigia externo capacitado durante toda a duração dos serviços
+- Tripé de resgate posicionado sobre a entrada
+
+4.3 PROIBIÇÕES EXPRESSAS NO CANTEIRO
+- Álcool e substâncias psicoativas: tolerância zero — demissão imediata
+- Ferramentas sem identificação de calibração ou CA vencido: apreensão imediata
+- Andaime sem inspeção documentada nas últimas 72h: interdição
+- Trabalho em área sem sinalização ou tapumes: interdição
+
+CAPÍTULO 5 — SAÚDE MENTAL E BEM-ESTAR NO CANTEIRO
+
+5.1 PROGRAMA DE SAÚDE MENTAL
+A ConstrutécBR reconhece que o trabalho em construção civil gera alta carga física
+e mental. O programa inclui:
+- DDS (Diálogo Diário de Segurança): obrigatório no início de cada turno (5 min)
+- Canal de apoio psicológico: 0800-xxx-xxxx (24h, sigiloso)
+- Pesquisa de clima por obra: trimestral
+
+5.2 ASSÉDIO MORAL NO CANTEIRO
+Condutas expressamente proibidas por qualquer nível hierárquico:
+- Pressão para trabalhar sem EPI "para agilizar a obra"
+- Humilhação pública de trabalhadores em frente à equipe
+- Ameaça de demissão para forçar trabalho em condições inseguras
+- Assédio sexual verbal ou físico
+
+Denúncias: etica.construtecbr.com.br (anônimo e confidencial)
+Prazo de investigação: 20 dias úteis
+
+================================================================================
+FIM DA POLÍTICA DE SAÚDE E SEGURANÇA — PSSB-004 — ConstrutécBR
+================================================================================

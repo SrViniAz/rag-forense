@@ -1,0 +1,83 @@
+================================================================================
+CONSTRUTÉCBR INFRAESTRUTURA S.A.
+POLÍTICA FINANCEIRA CORPORATIVA — PFC-001
+Versão 3.2 | Vigência: Janeiro/2024 | Revisão: Janeiro/2026
+Aprovada pelo: Comitê Executivo | CFO | Conselho de Administração
+================================================================================
+
+CAPÍTULO 1 — OBJETIVO E ESCOPO
+
+1.1 OBJETIVO
+Esta política estabelece diretrizes para a gestão financeira da ConstrutécBR
+Infraestrutura S.A., garantindo conformidade com normas contábeis (CPC, IFRS),
+Lei de Licitações (14.133/21) e regulamentações do setor da construção civil.
+
+1.2 ESCOPO
+Aplica-se a todos os colaboradores, gestores e subempreiteiros que realizem ou
+aprovem transações financeiras em nome da ConstrutécBR.
+
+CAPÍTULO 2 — ALÇADAS DE APROVAÇÃO
+
+2.1 TABELA DE ALÇADAS — CONTRATOS E ADITIVOS DE OBRA
+
+Nível 1 — Gestor de obra:
+- Limite individual: até R$ 10.000,00
+- Documentação: nota fiscal + justificativa no sistema de gestão de obras
+
+Nível 2 — Diretor de obras:
+- Limite: R$ 10.001,00 a R$ 100.000,00
+- Aprovação adicional: Controller financeiro
+- Documentação: nota fiscal + 3 cotações + medição aprovada
+
+Nível 3 — CFO:
+- Limite: R$ 100.001,00 a R$ 500.000,00
+- Aprovação adicional: CEO para valores acima de R$ 250.000,00
+- Documentação: proposta + análise de custo-benefício + aprovação jurídica
+
+Nível 4 — Conselho de Administração:
+- Limite: acima de R$ 500.000,00
+- Quórum mínimo: 2/3 dos conselheiros
+
+2.2 ADITIVOS CONTRATUAIS
+- Todo aditivo acima de R$ 50.000,00 deve passar por revisão jurídica prévia
+- Aditivos que alterem prazo de entrega exigem novo cronograma físico-financeiro
+- Vedado assinar aditivo sem aprovação conforme alçada correspondente ao valor total
+
+2.3 REAJUSTE CONTRATUAL
+- Índice padrão da ConstrutécBR: IPCA (Índice Nacional de Preços ao Consumidor Amplo)
+- Reajuste por INCC, IGP-M ou dólar: somente com justificativa técnica e aprovação do CFO
+- Frequência máxima de reajuste: anual
+- Reajuste retroativo: vedado em qualquer hipótese
+- Reajuste de subempreiteiros: deve espelhar o índice pactuado com o contratante principal
+
+2.4 MEDIÇÕES E PAGAMENTOS
+- Pagamentos somente após medição aprovada pelo engenheiro fiscal da obra
+- Prazo padrão: 30 dias após aprovação da medição
+- Antecipação: somente com desconto financeiro aprovado pelo Controller
+- Subempreiteiros com irregularidades no INSS ou FGTS: pagamentos suspensos
+
+CAPÍTULO 3 — GESTÃO DE SUBEMPREITEIROS
+
+3.1 PROCESSO DE CONTRATAÇÃO
+Toda subcontratação acima de R$ 20.000,00 requer:
+a) Mínimo de 3 cotações de empresas distintas
+b) Análise de regularidade fiscal (Receita Federal, FGTS, INSS)
+c) Comprovação de registro no CREA/CAU quando aplicável
+d) Aprovação conforme alçadas do Capítulo 2
+
+3.2 RESPONSABILIDADE SOLIDÁRIA
+A ConstrutécBR responde solidariamente por:
+- Encargos trabalhistas de subempreiteiros nas suas instalações
+- Acidentes de trabalho de terceirizados nos canteiros de obra
+- Obrigações previdenciárias não cumpridas pelos subcontratados
+
+CAPÍTULO 4 — PENALIDADES E CONSEQUÊNCIAS
+
+4.1 INFRAÇÕES GRAVES
+- Assinatura de aditivo fora da alçada autorizada: suspensão + investigação
+- Pagamento sem medição aprovada: responsabilização civil
+- Fracionamento de valores para contornar alçadas: demissão por justa causa
+
+================================================================================
+FIM DA POLÍTICA FINANCEIRA — PFC-001 — ConstrutécBR
+================================================================================

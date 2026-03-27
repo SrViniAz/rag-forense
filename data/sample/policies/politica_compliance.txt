@@ -1,0 +1,230 @@
+================================================================================
+CONSTRUTÉCBR INFRAESTRUTURA S.A.
+POLÍTICA DE COMPLIANCE, ÉTICA E CONFORMIDADE REGULATÓRIA — PCE-003
+Versão 4.1 | Vigência: Março/2024 | Revisão: Março/2026
+Aprovada pelo: Comitê de Compliance | CEO | Conselho de Administração
+================================================================================
+
+CAPÍTULO 1 — PROGRAMA DE COMPLIANCE
+
+1.1 MISSÃO DO COMPLIANCE
+O Programa de Compliance da organização tem por missão prevenir, detectar e
+remediar violações de leis, regulamentos, políticas internas e padrões éticos,
+protegendo a reputação e sustentabilidade do negócio.
+
+1.2 ESTRUTURA DE GOVERNANÇA
+- Chief Compliance Officer (CCO): responsável pela gestão do programa
+- Comitê de Compliance: CCO, CFO, Diretor Jurídico, CISO, DPO
+- Reuniões: mensais (ordinárias) e extraordinárias quando necessário
+- Reporte ao Conselho: trimestral
+
+1.3 INDEPENDÊNCIA DO COMPLIANCE
+O CCO tem acesso direto ao Comitê de Auditoria e ao Conselho de Administração,
+sem necessidade de aprovação de qualquer diretoria executiva.
+Conflito de interesse do próprio CCO: reportado diretamente ao Presidente do Conselho.
+
+
+CAPÍTULO 2 — CÓDIGO DE ÉTICA E CONDUTA
+
+2.1 PRINCÍPIOS FUNDAMENTAIS
+
+Integridade:
+Agir com honestidade em todas as relações, internas e externas, mesmo quando
+ninguém está observando. Recusar vantagens indevidas em qualquer circunstância.
+
+Respeito:
+Tratar todos com dignidade, independentemente de hierarquia, raça, gênero,
+religião, orientação sexual, origem social ou qualquer outra característica.
+
+Transparência:
+Comunicar informações de forma clara, precisa e tempestiva, sem omissões
+que possam induzir terceiros a erro.
+
+Responsabilidade:
+Assumir as consequências das próprias ações e decisões, sem transferir
+culpas ou omitir erros que possam prejudicar a organização ou terceiros.
+
+2.2 CONFLITO DE INTERESSES
+
+Definição:
+Conflito de interesse ocorre quando os interesses pessoais de um colaborador
+(ou de pessoas próximas) podem influenciar — real ou potencialmente —
+suas decisões profissionais.
+
+Situações que exigem declaração obrigatória:
+- Participação societária em fornecedor, cliente ou concorrente (qualquer %)
+- Familiar até 2º grau em posição de decisão em empresa com relação comercial
+- Recebimento de presentes, viagens ou hospitalidade de valor acima de R$ 200,00
+- Negociação de emprego em empresa com quem a organização tem relação comercial
+
+Procedimento:
+a) Declaração no sistema de compliance em até 24h do conhecimento do fato
+b) Afastamento imediato do processo de decisão envolvido
+c) CCO decide sobre necessidade de investigação adicional
+d) Registro permanente no dossiê do colaborador
+
+2.3 PRESENTES E HOSPITALIDADE
+
+Recebimento (de terceiros para colaboradores):
+- Brindes institucionais (canetas, agendas, camisetas): permitidos
+- Presentes de valor: VEDADO receber qualquer item acima de R$ 200,00
+- Refeições: permitidas se o contexto for genuinamente profissional
+- Viagens custeadas por terceiros: VEDADO, salvo aprovação do CCO
+
+Oferta (da empresa para terceiros):
+- Brindes corporativos: até R$ 150,00 por pessoa por evento
+- Refeições de negócios: até R$ 200,00 por pessoa
+- Patrocínios de eventos: somente com aprovação do CCO
+- Agentes públicos: VEDADO qualquer presente ou refeição além do estritamente
+  necessário ao relacionamento institucional
+
+
+CAPÍTULO 3 — PREVENÇÃO À LAVAGEM DE DINHEIRO (PLD/FT)
+
+3.1 OBRIGAÇÕES LEGAIS
+A organização cumpre as obrigações da Lei 9.613/1998 (Lavagem de Dinheiro),
+alterada pela Lei 12.683/2012, e as Resoluções do COAF e BACEN aplicáveis.
+
+3.2 IDENTIFICAÇÃO E QUALIFICAÇÃO DE CLIENTES (KYC — Know Your Customer)
+Clientes Pessoa Jurídica — documentos obrigatórios:
+- Contrato social/estatuto atualizado
+- Comprovante de inscrição no CNPJ (situação ativa)
+- Documentos dos sócios/administradores
+- Declaração de beneficiário final (sócio com > 25% do capital)
+- Atualização cadastral: anual (baixo risco) ou semestral (médio/alto risco)
+
+Clientes Pessoa Física — documentos obrigatórios:
+- RG e CPF com foto
+- Comprovante de renda compatível com a operação
+- Comprovante de residência
+
+3.3 OPERAÇÕES QUE EXIGEM ANÁLISE ESPECIAL (RED FLAGS)
+Os colaboradores devem reportar ao Compliance qualquer operação que apresente:
+- Pagamentos em espécie acima de R$ 10.000,00
+- Fragmentação de transações para contornar limites
+- Clientes que recusam fornecer documentos sem justificativa
+- Transações incompatíveis com o perfil de renda/atividade do cliente
+- Transferências para países de alta risk (listas FATF/GAFI)
+- Pagamentos para beneficiários não identificados na relação comercial
+
+3.4 COMUNICAÇÃO AO COAF
+Operações suspeitas devem ser comunicadas ao COAF via SISCOAF:
+- Prazo: até 24h após a identificação da suspeita
+- Responsável: CCO (ou Compliance Officer designado)
+- Sigilo: vedada a comunicação ao cliente sobre o reporte
+
+
+CAPÍTULO 4 — LGPD — PROTEÇÃO DE DADOS PESSOAIS
+
+4.1 PRINCÍPIOS DO TRATAMENTO DE DADOS
+O tratamento de dados pessoais pela organização obedece aos princípios:
+- Finalidade: coleta apenas para fins específicos e informados ao titular
+- Adequação: compatibilidade com a finalidade declarada
+- Necessidade: mínimo necessário para a finalidade
+- Livre acesso: garantia de consulta aos dados pelo titular
+- Qualidade: exatidão, clareza e atualização dos dados
+- Transparência: informações claras sobre o tratamento
+- Segurança: medidas técnicas e administrativas de proteção
+- Prevenção: adoção de medidas para prevenir danos
+- Não discriminação: vedado uso discriminatório
+- Responsabilização: demonstração do cumprimento das normas
+
+4.2 BASES LEGAIS PARA TRATAMENTO
+O tratamento de dados somente ocorre com base em uma das hipóteses do Art. 7º LGPD:
+- Consentimento: colhido de forma livre, informada e inequívoca
+- Obrigação legal: cumprimento de exigência normativa
+- Execução de contrato: necessário para o cumprimento do acordo
+- Legítimo interesse: após análise de impacto (DPIA)
+
+4.3 ENCARREGADO DE DADOS (DPO)
+- Nome e contato do DPO: publicados no site institucional
+- Canal para titulares: dpo@empresa.com.br
+- Prazo de resposta a solicitações de titulares: 15 dias corridos
+- Relatório de impacto (DPIA): obrigatório para novos tratamentos de alto risco
+
+4.4 GESTÃO DE INCIDENTES DE SEGURANÇA
+Fluxo obrigatório:
+1. Detecção → Reporte interno em até 2h (para o CISO e DPO)
+2. Análise de impacto → Até 24h após a detecção
+3. Notificação à ANPD → Em até 72h (quando há risco relevante)
+4. Comunicação aos titulares → Sem demora injustificada
+5. Medidas corretivas → Imediatas e documentadas
+6. Relatório de incidente → Arquivado por 5 anos
+
+4.5 RETENÇÃO E DESCARTE DE DADOS
+Prazos de retenção:
+- Dados de clientes (contratuais): 5 anos após fim do contrato
+- Dados de colaboradores: 5 anos após desligamento
+- Dados de candidatos não selecionados: 6 meses
+- Dados de acesso a sistemas (logs): 12 meses
+- Dados fiscais e financeiros: 5 anos (obrigação legal)
+
+Descarte:
+- Dados em papel: fragmentação certificada
+- Dados digitais: sobrescrita segura (mínimo 3 passes) + certificado de destruição
+
+
+CAPÍTULO 5 — TREINAMENTO E CULTURA DE COMPLIANCE
+
+5.1 TREINAMENTOS OBRIGATÓRIOS
+Todos os colaboradores (incluindo prestadores de serviços com acesso a sistemas):
+
+Treinamento anual de Código de Ética:
+- Formato: e-learning + certificado de conclusão
+- Prazo: até 30/03 de cada ano
+- Não conclusão: bloqueio de acesso ao sistema até regularização
+
+Treinamento de LGPD:
+- Obrigatório para todos que acessam dados pessoais
+- Frequência: anual
+- Áreas de alto risco (RH, Marketing, TI): semestral
+
+Treinamento de PLD/FT:
+- Obrigatório para equipes Comercial, Financeiro, Compliance e Jurídico
+- Frequência: semestral
+- Atualização: sempre que houver mudança normativa relevante
+
+5.2 CANAL DE DENÚNCIAS
+- URL: etica.empresa.com.br (anônimo e confidencial)
+- Telefone: 0800-xxx-xxxx (24h, 7 dias)
+- E-mail: denuncias@empresa.com.br
+- Caixa física: recepção e unidades regionais
+
+Garantias ao denunciante:
+- Anonimato preservado (quando solicitado)
+- Proibição de retaliação (qualquer forma de retaliação = demissão por justa causa)
+- Prazo de investigação: 30 dias úteis
+- Feedback ao denunciante: ao final da investigação (quando identificado)
+
+5.3 INVESTIGAÇÕES INTERNAS
+- Abertura: CCO após triagem inicial (até 5 dias úteis)
+- Investigador: independente da área investigada
+- Direito de defesa: garantido ao investigado em todas as fases
+- Sigilo: obrigatório durante toda a investigação
+- Sanções: conforme gravidade (advertência → suspensão → demissão → responsabilização criminal)
+
+
+CAPÍTULO 6 — MONITORAMENTO E AVALIAÇÃO DO PROGRAMA
+
+6.1 INDICADORES CHAVE (KPIs)
+- Taxa de conclusão de treinamentos: meta ≥ 95%
+- Volume de denúncias recebidas: monitorado (aumento = cultura positiva)
+- Tempo médio de resolução de denúncias: meta ≤ 30 dias
+- Número de conflitos de interesse declarados
+- Número de incidentes de PLD reportados ao COAF
+
+6.2 AUDITORIA INTERNA
+- Frequência: semestral (áreas de alto risco) ou anual (baixo risco)
+- Escopo: aderência às políticas, efetividade dos controles, gaps identificados
+- Relatório: ao Comitê de Compliance e Conselho
+
+6.3 AVALIAÇÃO DE EFETIVIDADE
+- Metodologia: avaliação de maturidade (OCDE / ISO 37001)
+- Frequência: anual
+- Benchmarking externo: a cada 2 anos com empresa especializada
+
+================================================================================
+FIM DA POLÍTICA DE COMPLIANCE, ÉTICA E CONFORMIDADE — PCE-003
+Próxima revisão: Março/2026
+Responsável: Chief Compliance Officer (CCO)
+================================================================================

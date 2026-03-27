@@ -1,0 +1,163 @@
+================================================================================
+CONTRATO DE SUBEMPREITADA — OBRAS DE FUNDAÇÃO
+ConstrutécBR Infraestrutura S.A. × Fundações Sul Construtora Ltda
+Contrato nº CSE-2024-047 | Obra: Edifício Corporativo Torre Norte — São Paulo/SP
+Data: 15/01/2024 | Vigência: 120 dias corridos a partir da emissão da OS
+================================================================================
+
+IDENTIFICAÇÃO DAS PARTES
+
+CONTRATANTE:
+Razão Social: ConstrutécBR Infraestrutura S.A.
+CNPJ: [fictício] 12.345.678/0001-90
+Endereço: Av. Paulista, 1000, 12º andar — São Paulo/SP
+Responsável Técnico: Eng. Ricardo Almeida — CREA-SP 123456
+
+SUBEMPREITEIRA:
+Razão Social: Fundações Sul Construtora Ltda
+CNPJ: [fictício] 98.765.432/0001-10
+Endereço: Rua das Obras, 200 — Santo André/SP
+Responsável Técnico: Eng. Marcos Pereira — CREA-SP 654321
+
+================================================================================
+
+CLÁUSULA 1 — OBJETO DO CONTRATO
+
+1.1 A subempreiteira se obriga a executar os serviços de fundação profunda
+(estacas tipo hélice contínua monitorada) para a obra Torre Norte, conforme
+projetos, memoriais e especificações técnicas anexos.
+
+1.2 Escopo de serviços:
+- Execução de 180 estacas hélice contínua, diâmetro 40cm, comprimento médio 18m
+- Ensaios de integridade (PDA em 5% das estacas)
+- Controle tecnológico do concreto (resistência mínima fck 25 MPa)
+- Elaboração do relatório de execução conforme ABNT NBR 6122
+
+================================================================================
+
+CLÁUSULA 2 — VALOR E CONDIÇÕES DE PAGAMENTO
+
+2.1 Valor total: R$ 1.847.500,00 (um milhão, oitocentos e quarenta e sete mil
+e quinhentos reais)
+
+2.2 Forma de pagamento:
+- 20% na mobilização (emissão da Ordem de Serviço)
+- 50% conforme medições quinzenais aprovadas pelo engenheiro fiscal
+- 25% na conclusão dos serviços e aprovação do relatório
+- 5% retido por 90 dias (garantia de qualidade)
+
+2.3 Reajuste: IPCA, aplicável após 12 meses de vigência contratual,
+limitado a uma aplicação por ano. Vedado reajuste por qualquer outro índice
+(IGP-M, INCC, dólar ou qualquer outro) sem aditivo formalizado e aprovado.
+
+2.4 Prazo de pagamento: 30 dias após aprovação da medição pelo fiscal da obra.
+Pagamentos fora do prazo: juros de 1% ao mês + IPCA pro rata die.
+
+================================================================================
+
+CLÁUSULA 3 — PRAZO DE EXECUÇÃO
+
+3.1 Prazo total: 90 (noventa) dias corridos a partir da emissão da Ordem de Serviço.
+
+3.2 Cronograma físico-financeiro:
+- Mobilização e montagem de equipamentos: dias 1 a 10
+- Execução das estacas: dias 11 a 75
+- Ensaios e relatórios: dias 76 a 90
+
+3.3 Multa por atraso na entrega parcial ou total:
+- 0,5% (meio por cento) por dia de atraso, calculado sobre o valor da etapa atrasada
+- Limite máximo de multa: 10% (dez por cento) do valor total do contrato
+- Após atingir o limite: direito de rescisão com cumulação de perdas e danos
+
+3.4 Prorrogação de prazo:
+- Somente mediante aditivo contratual escrito e aprovado conforme alçadas PFC-001
+- Fatos climáticos (chuvas acima da média histórica): documentados por pluviômetro
+- Fatos imputáveis à ConstrutécBR: negociação obrigatória em até 5 dias úteis
+
+================================================================================
+
+CLÁUSULA 4 — SAÚDE E SEGURANÇA DO TRABALHO
+
+4.1 A subempreiteira é integralmente responsável pelo cumprimento das NRs
+aplicáveis às suas atividades, especialmente NR-18 e NR-35.
+
+4.2 EPIs obrigatórios fornecidos pela subempreiteira a seus trabalhadores:
+- Capacete classe B com jugular
+- Calçado de segurança com biqueira de aço e solado antifuros
+- Protetor auricular (atenuação mínima 25 dB)
+- Luvas de proteção mecânica
+- Colete refletivo classe II
+
+4.3 A subempreiteira deve apresentar:
+- PCMSO e PPRA/PGR atualizados antes do início dos serviços
+- Comprovantes de treinamento NR-35 para todos que trabalhem em altura
+- Prontuário de EPI atualizado de cada trabalhador
+
+4.4 Acidente de trabalho:
+- A subempreiteira deve emitir a CAT em até 24h e comunicar imediatamente à
+  ConstrutécBR, que também emitirá CAT como responsável solidária
+- Custos com tratamento médico de acidente por negligência da subempreiteira
+  (ausência de EPI, falta de treinamento) serão descontados das medições
+
+4.5 A ConstrutécBR poderá realizar auditorias de SST sem aviso prévio.
+Irregularidades graves: paralisação imediata e prazo de 48h para correção.
+
+================================================================================
+
+CLÁUSULA 5 — PROTEÇÃO DE DADOS (LGPD)
+
+5.1 A subempreiteira, ao acessar sistemas da ConstrutécBR ou transmitir dados
+de seus trabalhadores, atua como OPERADORA de dados pessoais nos termos da
+Lei 13.709/2018 (LGPD).
+
+5.2 Obrigações da subempreiteira:
+- Tratar dados pessoais somente para as finalidades deste contrato
+- Não compartilhar dados de trabalhadores com terceiros sem autorização
+- Notificar a ConstrutécBR de qualquer incidente de segurança em até 24h
+- Excluir dados pessoais ao término do contrato, salvo obrigação legal
+
+================================================================================
+
+CLÁUSULA 6 — RESCISÃO CONTRATUAL
+
+6.1 A ConstrutécBR poderá rescindir este contrato por justa causa em caso de:
+a) Inadimplência por mais de 30 dias das obrigações contratuais
+b) Subcontratação de serviços sem autorização prévia da ConstrutécBR
+c) Irregularidade fiscal (INSS, FGTS, Certidão Negativa vencida)
+d) 3 ou mais infrações de SST em período de 30 dias
+e) Acidente grave por comprovada negligência da subempreiteira
+
+6.2 Rescisão imotivada pela ConstrutécBR:
+- Aviso prévio de 30 dias
+- Pagamento integral de serviços executados e medidos
+- Multa de 10% sobre o saldo remanescente do contrato
+
+6.3 Rescisão imotivada pela subempreiteira:
+- Aviso prévio de 30 dias
+- Multa de 15% sobre o saldo remanescente
+
+================================================================================
+
+CLÁUSULA 7 — FORO
+
+7.1 Fica eleito o foro da comarca de São Paulo/SP para dirimir eventuais
+disputas decorrentes deste contrato, com renúncia a qualquer outro, por mais
+privilegiado que seja.
+
+================================================================================
+ASSINATURAS
+
+ConstrutécBR Infraestrutura S.A.
+___________________________________
+Eng. Ricardo Almeida — Gerente de Obras
+CREA-SP 123456
+
+Fundações Sul Construtora Ltda
+___________________________________
+Eng. Marcos Pereira — Responsável Técnico
+CREA-SP 654321
+
+Data de assinatura: 15/01/2024
+
+[DOCUMENTO FICTÍCIO — CRIADO PARA FINS DE DEMONSTRAÇÃO DO RAG FORENSE]
+================================================================================

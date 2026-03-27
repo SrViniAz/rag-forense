@@ -1,0 +1,49 @@
+# ── Python ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Ambientes virtuais ────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# ── Credenciais — NUNCA commitar ──────────────────────────────────
+.env
+!.env.example
+
+# ── IDEs ──────────────────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Logs ──────────────────────────────────────────────────────────
+*.log
+logs/
+uvicorn.log
+
+# ── Uploads e dados gerados em runtime ───────────────────────────
+data/uploads/
+data/temp/
+
+# ── Resultados de benchmark ───────────────────────────────────────
+tests/benchmark/results/
+
+# ── Build e distribuição ──────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+
+# ── Cache de ferramentas ──────────────────────────────────────────
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
