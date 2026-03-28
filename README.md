@@ -39,16 +39,46 @@ Resposta:  4 violações identificadas pelo usuário
 
 ## Screenshots
 
-### Agent Pipeline — execução paralela ao vivo (SSE streaming)
-Os agentes acendem em tempo real enquanto processam: ORC roteia, JUR/FIN/COM/SAU buscam em paralelo, VAL sintetiza.
+### 1. Agent Pipeline — execução paralela ao vivo (SSE streaming)
+Os agentes acendem em tempo real: ORC roteia, JUR/FIN/COM/SAU buscam em paralelo, VAL sintetiza. O usuário acompanha cada agente completando sua análise.
 
 ![Agent Pipeline ao vivo](docs/screenshots/agent-pipeline-live.png)
 
-### Resultado da análise forense — rastreabilidade ponta-a-ponta
-Cada violação inclui severidade, base legal, fragment IDs rastreáveis (`[JUR-F1]`, `[JUR-F4]`) com documento, capítulo e trecho de apoio.
+### 2. Resultado da análise forense — rastreabilidade ponta-a-ponta
+Cada violação inclui severidade, base legal e fragment IDs rastreáveis (`[JUR-F1]`, `[JUR-F4]`) com documento, capítulo e trecho de apoio.
 Métricas: Confiança 95% · Fidelidade 90% · Relevância 100% · Alucinação Baixo.
 
 ![Resultado da consulta forense](docs/screenshots/forensic-result.png)
+
+### 3. Validar Reunião — análise de transcrições contra políticas corporativas
+O sistema analisa transcrições de reuniões de obra e identifica violações de alçada, decisões sem aprovação do CFO e problemas de conformidade LGPD — com Agent Timeline ao vivo.
+
+![Validar Reunião](docs/screenshots/validar-reuniao.png)
+
+### 4. Benchmark ao vivo — single-agent vs multi-agente
+Comparação quantitativa com a mesma pergunta nos dois modos. O multi-agente encontra mais violações (+4), mais fragmentos (+4) e maior cobertura de domínios — provando o valor da arquitetura paralela.
+
+![Benchmark ao vivo](docs/screenshots/benchmark.png)
+
+### 5. Documentos — base de referência e contratos de fornecedores
+Dois tipos de documentos separados: políticas internas da ConstrutécBR (base de referência permanente) e contratos de subempreiteiros (analisados proativamente ao fazer upload).
+
+![Gestão de Documentos](docs/screenshots/documentos.png)
+
+### 6. Alertas Proativos — violações detectadas sem o usuário perguntar
+O sistema analisa contratos automaticamente no momento do upload e gera alertas com severidade, base legal e recomendação. Cinco contratos monitorados simultaneamente.
+
+![Alertas Proativos](docs/screenshots/alertas-proativos.png)
+
+### 7. Log de Auditoria — registro imutável no Cosmos DB
+Toda consulta registrada com timestamp, agentes ativados, violações encontradas e score de confiança. Inclui consultas bloqueadas pelo Content Safety (ex: solicitação de dados pessoais com confiança 5%).
+
+![Log de Auditoria](docs/screenshots/auditoria.png)
+
+### 8. Dashboard de Métricas — performance em tempo real
+35 consultas históricas · Confiança média 89% · 89 violações detectadas · 5 alertas proativos · 0% taxa de rejeição. Gráficos de confiança ao longo do tempo, violações por agente, latência e distribuição de risco.
+
+![Dashboard de Métricas](docs/screenshots/metricas.png)
 
 ---
 
